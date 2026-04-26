@@ -1,0 +1,11 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+*.db
+*.sqlite3
+
+# OS junk
+.DS_Store
